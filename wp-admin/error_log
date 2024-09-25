@@ -1,0 +1,1 @@
+[25-Sep-2024 05:51:43 UTC] PHP Warning:  Undefined property: WP_Ajax_Upgrader_Skin::$api in /home/royoltec/architect.royoltech.com/wp-admin/includes/class-theme-upgrader.php on line 160

@@ -1,12 +1,12 @@
 /*
 Theme Name: Interio
-Theme URI: https://royoltech.com
-Author: Royoltech Solution
-Author URI: https://royoltech.com
+Theme URI: https://burgerthemes.com/interio-free/
+Author: burgersoftware
+Author URI: https://burgerthemes.com/
 Description: Prove that architecture is a visual art with a theme made for interior designers and architects! Interio has all it takes for a beautiful online presentation – a large set of portfolio templates, captivating interior design and house décor layouts, various blog styles & more. This modern theme comes with flexible options and is compatible with the WooCommerce plugin so you can sell your products online. Packed with stunning homepages and fully customisable inner pages, Interio will help you quickly build an alluring architecture and interior design website, Interio is specially made for Interior Design, Dining Room, Exterior Design, Kitchen Design, Living Room Design, Master Bedroom Design, Residential Design, Furniture Design, Office Design, Commercial Design, Hospital Design, Cottage, Architecture, Contractor, Construction, Building, Industrial, Industry & Manufacturing, Factory, Gardening, Lawn & Landscaping, Staging Website, Construction & Business, etc.
 Template: decorme
-Version: 1.1
-Tested up to: 6.6
+Version: 1.8
+Tested up to: 6.8
 Requires PHP: 5.6
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -18,7 +18,7 @@ This theme, like WordPress, is licensed under the GPL.
 Use it to make something cool, have fun, and share what you've learned with others.
 
 */
-/* 
+
 :root {
     --bs-gray:#dedede;
     --bs-gray-light: #f7f7f7;
@@ -34,23 +34,6 @@ Use it to make something cool, have fun, and share what you've learned with othe
     --bs-gradient:linear-gradient(180deg,rgba(255,255,255,0.15),rgba(255,255,255,0));
     --bs-theme-radius: 6.25rem;
     --bs-transition: all .35s cubic-bezier(.645,.045,.355,1);
-} */
-
-:root {
-  --bs-gray:#dedede;
-  --bs-gray-light: #f7f7f7;
-  --bs-primary:#cee002;
-  --bs-primary-shadow:rgb(254, 196, 0, 0.5);
-  --bs-secondary: #cecdcf;
-  --bs-secondarytwo: #b8b8b8;
-  --bs-gray-500: #f2f2f2;
-  --bs-gray-500-thumb: #c2c2c2;
-  --bs-font-sans-serif:'Roboto',system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
-  --bs-font-monospace:SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
-  --bs-font-awesome: "FontAwesome";
-  --bs-gradient:linear-gradient(180deg,rgba(255,255,255,0.15),rgba(255,255,255,0));
-  --bs-theme-radius: 6.25rem;
-  --bs-transition: all .35s cubic-bezier(.645,.045,.355,1);
 }
 
 /*===== Home Slider Two =====*/
@@ -180,3 +163,19 @@ Use it to make something cool, have fun, and share what you've learned with othe
     left: 0;
 }
 /*===== // =====*/
+.has-background.wp-block-post-author {
+    padding: 1rem;
+}
+.sidebar .widget .wp-block-group .wp-block-audio {
+    padding: 1.563rem 1.000rem 1.563rem;
+}
+.entry-content blockquote cite a:hover,
+.entry-content blockquote cite a:focus {
+    text-decoration: underline;
+}
+.wp-block-calendar table th {
+    font-weight: 600;
+}
+.wp-block-image figcaption {
+text-align: center;
+}

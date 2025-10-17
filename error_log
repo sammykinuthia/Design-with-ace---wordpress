@@ -1,0 +1,26 @@
+[17-Oct-2025 07:39:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function PHPMailer\PHPMailer\mail() in /home3/royoltec/architect.royoltech.com/wp-includes/PHPMailer/PHPMailer.php:880
+Stack trace:
+#0 /home3/royoltec/architect.royoltech.com/wp-includes/PHPMailer/PHPMailer.php(1968): PHPMailer\PHPMailer\PHPMailer->mailPassthru('admin@architect...', '[Design With Ac...', 'Hi admin,\r\n\r\nTh...', 'Date: Fri, 17 O...', NULL)
+#1 /home3/royoltec/architect.royoltech.com/wp-includes/PHPMailer/PHPMailer.php(1691): PHPMailer\PHPMailer\PHPMailer->mailSend('Date: Fri, 17 O...', 'Hi admin,\r\n\r\nTh...')
+#2 /home3/royoltec/architect.royoltech.com/wp-includes/PHPMailer/PHPMailer.php(1523): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/royoltec/architect.royoltech.com/wp-includes/pluggable.php(547): PHPMailer\PHPMailer\PHPMailer->send()
+#4 /home3/royoltec/architect.royoltech.com/wp-includes/user.php(2779): wp_mail(Array, '[Design With Ac...', 'Hi admin,\n\nThis...', Array)
+#5 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/plesk/wp-cli-toolkit-command/src/Admin_Username_Command.php(338): wp_update_user(Array)
+#6 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/plesk/wp-cli-toolkit-command/src/Admin_Username_Command.php(291): Admin_Username_Command->_update_wp_user(Array)
+#7 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/plesk/wp-cli-toolkit-command/src/Admin_Username_Command.php(165): Admin_Username_Command->_set_password(Object(WP_User), 'admin')
+#8 [internal function]: Admin_Username_Command->change(Array, Array)
+#9 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/wp-cli/wp-cli/php/WP_CLI/Dispatcher/CommandFactory.php(100): call_user_func(Array, Array, Array)
+#10 [internal function]: WP_CLI\Dispatcher\CommandFactory::WP_CLI\Dispatcher\{closure}(Array, Array)
+#11 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/wp-cli/wp-cli/php/WP_CLI/Dispatcher/Subcommand.php(497): call_user_func(Object(Closure), Array, Array)
+#12 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/wp-cli/wp-cli/php/WP_CLI/Runner.php(470): WP_CLI\Dispatcher\Subcommand->invoke(Array, Array, Array)
+#13 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/wp-cli/wp-cli/php/WP_CLI/Runner.php(493): WP_CLI\Runner->run_command(Array, Array)
+#14 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/wp-cli/wp-cli/php/WP_CLI/Runner.php(1315): WP_CLI\Runner->run_command_and_exit()
+#15 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/wp-cli/wp-cli/php/WP_CLI/Bootstrap/LaunchRunner.php(28): WP_CLI\Runner->start()
+#16 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/wp-cli/wp-cli/php/bootstrap.php(84): WP_CLI\Bootstrap\LaunchRunner->process(Object(WP_CLI\Bootstrap\BootstrapState))
+#17 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/wp-cli/wp-cli/php/wp-cli.php(35): WP_CLI\bootstrap()
+#18 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/vendor/wp-cli/wp-cli/php/boot-fs.php(17): require_once('/usr/local/cpan...')
+#19 /usr/local/cpanel/3rdparty/wp-toolkit/plib/vendor/wp-cli/wpt-wp-cli.php(31): require_once('/usr/local/cpan...')
+#20 Command line code(1): require('/usr/local/cpan...')
+#21 {main}
+  thrown in /home3/royoltec/architect.royoltech.com/wp-includes/PHPMailer/PHPMailer.php on line 880
+[17-Oct-2025 09:20:11 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home3/royoltec/architect.royoltech.com/wp-content/themes/decorme/inc/extras.php on line 264
